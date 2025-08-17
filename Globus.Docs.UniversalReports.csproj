@@ -1,0 +1,168 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <LangVersion>preview</LangVersion>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{FFDF5AD8-3530-40A2-A0DC-4EF59384B738}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Globus.Docs.UniversalReports</RootNamespace>
+    <AssemblyName>Globus.Docs.UniversalReports</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>C:\Program Files %28x86%29\T-FLEX DOCs 15\Program\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\..\..\..\..\..\Program Files (x86)\T-FLEX DOCs 15\Program\Microsoft.Office.Interop.Excel.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.ValueTuple.4.5.0\lib\netstandard1.0\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="TFlex.DOCs.Model">
+      <HintPath>..\..\..\..\..\Program Files (x86)\T-FLEX DOCs 15\Program\TFlex.DOCs.Model.dll</HintPath>
+    </Reference>
+    <Reference Include="TFlex.Reporting, Version=15.4.0.30, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\Program Files (x86)\T-FLEX DOCs 15\Program\TFlex.Reporting.dll</HintPath>
+    </Reference>
+    <Reference Include="TFlexAPI">
+      <HintPath>..\..\..\..\..\..\Program Files\T-FLEX CAD 16\Program\TFlexAPI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Data\BomSections.cs" />
+    <Compile Include="Data\Guids.cs" />
+    <Compile Include="Data\DocumentsForWrap.cs" />
+    <Compile Include="Data\DocumentSortingOrder.cs" />
+    <Compile Include="Data\TypeObjects.cs" />
+    <Compile Include="Domain\Model\BuyProducts\BuyProductsDocument.cs" />
+    <Compile Include="Domain\Model\BuyProducts\EntranceDocument.cs" />
+    <Compile Include="Domain\Model\BuyProducts\SettingsBuyProducts.cs" />
+    <Compile Include="Domain\Model\CellCad.cs" />
+    <Compile Include="Domain\Model\GetObjectByExcel.cs" />
+    <Compile Include="Domain\Model\HierarchyReportObject.cs" />
+    <Compile Include="Domain\Model\ReportObject.cs" />
+    <Compile Include="Domain\Model\ReportSettings.cs" />
+    <Compile Include="Domain\Model\Specification_2_113\SettingsSpecification_2_113.cs" />
+    <Compile Include="Domain\Model\SupplyDistribution\ReplacementRules.cs" />
+    <Compile Include="Domain\Model\SupplyDistribution\SortSupplyItems.cs" />
+    <Compile Include="Domain\Model\SupplyDistribution\SupplyGroup.cs" />
+    <Compile Include="Domain\Model\SupplyDistribution\SupplyItem.cs" />
+    <Compile Include="Domain\Model\SupplyDistribution\XlsDocument.cs" />
+    <Compile Include="Domain\Model\SupplyDistribution\SettingsSupplyDistribution.cs" />
+    <Compile Include="Domain\Model\TextNormalizer.cs" />
+    <Compile Include="Domain\Model\Xls.cs" />
+    <Compile Include="Domain\UseCase\BuyProductsReport\CreateCadBuyProductsReport.cs" />
+    <Compile Include="Domain\UseCase\BuyProductsReport\DataByProductReport.cs" />
+    <Compile Include="Domain\UseCase\BuyProductsReport\RowFormBuyProductsReport.cs" />
+    <Compile Include="Domain\UseCase\SplitCommonAndVarPartsByMakes.cs" />
+    <Compile Include="Domain\UseCase\GetReportObjects.cs" />
+    <Compile Include="Domain\UseCase\Specification_2_113\CellFromSpecification_2_113.cs" />
+    <Compile Include="Domain\UseCase\Specification_2_113\CreateCadDocumentBySpec_2_113.cs" />
+    <Compile Include="Domain\UseCase\Specification_2_113\DocumentTypeComparer.cs" />
+    <Compile Include="Domain\UseCase\Specification_2_113\RowFormSpecification_2_113.cs" />
+    <Compile Include="Domain\UseCase\Specification_2_113\DataFormSpecification_2_113.cs" />
+    <Compile Include="Domain\UseCase\Specification_2_113\SortOtherItemsBySpec_2_113.cs" />
+    <Compile Include="Domain\UseCase\Specification_2_113\SortReportObjectBySpec_2_113.cs" />
+    <Compile Include="Domain\UseCase\Specification_2_113\TextFormatterSpecification_2_113.cs" />
+    <Compile Include="Domain\UseCase\TextFormatter.cs" />
+    <Compile Include="Domain\Model\WaitCursor.cs" />
+    <Compile Include="Presentation\BuyProductsReportGenerator.cs" />
+    <Compile Include="Presentation\Forms\FormBuyProducts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentation\Forms\FormBuyProducts.Designer.cs">
+      <DependentUpon>FormBuyProducts.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Presentation\Forms\FormSpecification_2_133.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentation\Forms\FormSpecification_2_133.Designer.cs">
+      <DependentUpon>FormSpecification_2_133.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Presentation\Forms\FormSupplyAddRemainsItems.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentation\Forms\FormSupplyAddRemainsItems.Designer.cs">
+      <DependentUpon>FormSupplyAddRemainsItems.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Presentation\Forms\FormSupplyDistribution.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentation\Forms\FormSupplyDistribution.Designer.cs">
+      <DependentUpon>FormSupplyDistribution.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Presentation\Forms\IndicationForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentation\Forms\IndicationForm.Designer.cs">
+      <DependentUpon>IndicationForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Presentation\Forms\PgBarWithText.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Presentation\Forms\PgBarWithText1.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Presentation\Forms\PgBarWithText1.Designer.cs">
+      <DependentUpon>PgBarWithText1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Presentation\ESKDReportGenerator.cs" />
+    <Compile Include="Presentation\SupplyDistributionReportGenerator.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Presentation\Forms\FormBuyProducts.resx">
+      <DependentUpon>FormBuyProducts.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Presentation\Forms\FormSpecification_2_133.resx">
+      <DependentUpon>FormSpecification_2_133.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Presentation\Forms\FormSupplyAddRemainsItems.resx">
+      <DependentUpon>FormSupplyAddRemainsItems.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Presentation\Forms\FormSupplyDistribution.resx">
+      <DependentUpon>FormSupplyDistribution.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Presentation\Forms\IndicationForm.resx">
+      <DependentUpon>IndicationForm.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
